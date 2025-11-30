@@ -1,0 +1,37 @@
+# --- ROS 2 colcon artifacts ---
+/build/
+/install/
+/log/
+/.colcon/
+
+# --- CMake / build system noise ---
+CMakeCache.txt
+CMakeFiles/
+cmake-build-*/
+compile_commands.json
+
+# --- Python bytecode & packaging ---
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+*.egg
+/build/lib/
+/dist/
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+
+# --- Editor & OS clutter ---
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# --- Logs & misc ---
+*.log
